@@ -4,6 +4,6 @@ Hardware layout:
 
 * http://www.keyboard-layout-editor.com/#/gists/20a08aa7f56c7da7c69ccb951c14491e
 
-[![](https://kle-render.herokuapp.com/api/20a08aa7f56c7da7c69ccb951c14491e?6)]
+![](https://kle-render.herokuapp.com/api/20a08aa7f56c7da7c69ccb951c14491e?6)
 
 (Bottom numbers are LED's in the order of the LED strip, starting from 1)
