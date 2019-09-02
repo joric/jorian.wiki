@@ -27,9 +27,6 @@ Receiver speed changed to 250k baud as well.
 
 ## References
 
-See https://github.com/joric/bluetosis/tree/jorian
+Possible bluetooth firmware: https://github.com/joric/bluetosis/tree/jorian
 
 RGB modes are incomplete. Critical section interferes with radio, should've used radio notification and update on inactivity.
-
-* https://github.com/joric/bluetosis/tree/jorian/
-* https://github.com/joric/mitosis/tree/jorian-rgb/
