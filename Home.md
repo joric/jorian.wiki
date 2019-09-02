@@ -1,6 +1,6 @@
 Welcome to the jorian wiki!
 
-### RGB firmware
+### Radio firmware
 
 #### Precompiled binaries
 
@@ -12,6 +12,12 @@ Press 3 thumb keys simultaneously to switch between RGB modes
 Receiver module firmware is not really modified, but I've added 250k baud support as in [here](https://github.com/reversebias/mitosis/pull/10) for 3.3V Pro Micros
 
 * https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-receiver.hex
+
+### QMK firmware
+
+* [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
+
+* https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian
 
 #### Source code
 
