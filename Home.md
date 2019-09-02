@@ -17,7 +17,7 @@ Receiver module firmware is not really modified, but I've added 250k baud suppor
 
 * [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
 
-Added Jian layout (see http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)
+Added [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f).
 Receiver speed changed to 250k baud as well.
 
 ## Source code
