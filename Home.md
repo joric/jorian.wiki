@@ -26,7 +26,7 @@ Receiver speed changed to 250k baud as well.
 [![](http://img.youtube.com/vi/Uoy7foopaZE/0.jpg)](https://youtu.be/Uoy7foopaZE)
 
 Receiver in this video is built from [BlueMicro YJ-14015](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) 
-and 3.3V Pro Micro (no level shifters or voltage regulators required).
+and 3.3V Pro Micro (no level shifters).
 
 ## References
 
