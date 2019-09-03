@@ -18,7 +18,7 @@ Receiver speed changed to 250k baud as well.
 
 ## Source code
 
-* https://github.com/joric/mitosis/tree/jorian-rgb/
+* https://github.com/joric/mitosis/tree/jorian-rgb/mitosis-keyboard-basic
 * https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian
 
 ## References
