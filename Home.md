@@ -42,6 +42,8 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 -c init -c "reset halt" -c "flash write_image erase %file:\=/%" -c "reset" -c exit
 ```
 
+For setting up the environment please read the original readme from https://github.com/reversebias/mitosis
+
 ## References
 
 Bluetooth firmware in progress: https://github.com/joric/bluetosis/tree/jorian
