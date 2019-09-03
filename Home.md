@@ -30,6 +30,6 @@ and 3.3V Pro Micro (no level shifters).
 
 ## References
 
-Possible bluetooth firmware: https://github.com/joric/bluetosis/tree/jorian
+Bluetooth firmware in progress: https://github.com/joric/bluetosis/tree/jorian
 
 RGB modes are incomplete. Critical section interferes with radio, should've used radio notification and update on inactivity.
