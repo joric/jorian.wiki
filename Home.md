@@ -25,6 +25,9 @@ Receiver speed changed to 250k baud as well.
 
 [![](http://img.youtube.com/vi/Uoy7foopaZE/0.jpg)](https://youtu.be/Uoy7foopaZE)
 
+Receiver in this video is built from https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015
+and 3.3V Pro Micro (no level shifters or voltage regulators required).
+
 ## References
 
 Possible bluetooth firmware: https://github.com/joric/bluetosis/tree/jorian
