@@ -28,6 +28,20 @@ Receiver speed changed to 250k baud as well.
 Receiver in this video is built from [BlueMicro YJ-14015](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) 
 and 3.3V Pro Micro (no level shifters).
 
+### build.cmd from the video:
+```bat
+@echo off
+set path=C:\SDK\openocd-0.10.0-dev-00247-g73b676c\bin-x64;%path%
+
+set file=custom\armgcc\_build\nrf51822_xxac.hex
+cd custom\armgcc && bash -c "make" || exit
+
+cd %~dp0
+
+openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
+-c init -c "reset halt" -c "flash write_image erase %file:\=/%" -c "reset" -c exit
+```
+
 ## References
 
 Bluetooth firmware in progress: https://github.com/joric/bluetosis/tree/jorian
