@@ -21,6 +21,10 @@ Receiver speed changed to 250k baud as well.
 * https://github.com/joric/mitosis/tree/jorian-rgb (mitosis-keyboard-basic/mitosis-receiver-basic)
 * https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian
 
+## Instructional Video
+
+[![](http://img.youtube.com/vi/Uoy7foopaZE/0.jpg)](https://youtu.be/Uoy7foopaZE)
+
 ## References
 
 Possible bluetooth firmware: https://github.com/joric/bluetosis/tree/jorian
