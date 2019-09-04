@@ -46,6 +46,5 @@ For the rest please read README at https://github.com/reversebias/mitosis
 
 ## References
 
-Bluetooth firmware in progress: https://github.com/joric/bluetosis/tree/jorian
-
+Bluetooth firmware in progress: https://github.com/joric/bluetosis/tree/jorian/firmware
 RGB modes are incomplete. Critical section interferes with radio, should've used radio notification and update on inactivity.
