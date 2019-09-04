@@ -12,4 +12,4 @@ Please refer to https://github.com/joric/jorian/issues/1
 * **(Major issue) Li-Po charger jumpers on the back side of the PCB are really messed up (fixable with the wire)**
 
 #### Possible future issues
-* Battery can leak through the turned off LED strip. Maybe add a mosfet to disconnect it from VCC.
+* Battery can leak through the turned off LED strip. Maybe add a mosfet to disconnect it.
