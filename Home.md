@@ -41,4 +41,4 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 For the rest please read README at https://github.com/reversebias/mitosis
 
 ## References
-* [Incomplete Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (does not work yet - no RGB support, no layout)
+* [Incomplete Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (does not work yet - no RGB support, no layout support)
