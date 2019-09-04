@@ -16,11 +16,6 @@ Receiver speed changed to 250k baud as well.
 
 * [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
 
-## Source code
-
-* https://github.com/joric/mitosis/tree/jorian-rgb (mitosis-keyboard-basic/mitosis-receiver-basic)
-* https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian
-
 ## Instructional Video
 
 [![](http://img.youtube.com/vi/Uoy7foopaZE/0.jpg)](https://youtu.be/Uoy7foopaZE)
@@ -44,8 +39,11 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 
 For the rest please read README at https://github.com/reversebias/mitosis
 
-## References
+## Source code
 
-Bluetooth firmware in progress. Mind that RGB modes are incomplete. Critical section interferes with radio, should've used radio notification and update on inactivity
+## Source code
 
-* https://github.com/joric/bluetosis/tree/jorian/firmware
+* https://github.com/joric/mitosis/tree/jorian-rgb (mitosis-keyboard-basic/mitosis-receiver-basic)
+* https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian
+* https://github.com/joric/bluetosis/tree/jorian/firmware (incomplete bluetooth firmware)
+
