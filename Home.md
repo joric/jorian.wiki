@@ -1,6 +1,6 @@
 Welcome to the jorian wiki!
 
-## Precompiled binaries
+## Jorian RGB firmware
 
 ### Radio firmware
 
