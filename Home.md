@@ -42,5 +42,5 @@ For the rest please read README at https://github.com/reversebias/mitosis
 ## Source code
 
 * [Radio firmware for the halves and receiver](https://github.com/joric/mitosis/tree/jorian-rgb) (250K baud for 3.3V Pro Micro)
-* [QMK firmware for the Mitosis Receiver](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (Jian Layout)
+* [QMK firmware for the Mitosis Receiver](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250K baud, Jian Layout)
 * [Incomplete Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (does not work yet)
