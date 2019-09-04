@@ -41,8 +41,6 @@ For the rest please read README at https://github.com/reversebias/mitosis
 
 ## Source code
 
-## Source code
-
 ### Mitosis firmware for the halves and Mitosis receiver
 * https://github.com/joric/mitosis/tree/jorian-rgb
 
