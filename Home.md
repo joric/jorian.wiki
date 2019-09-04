@@ -9,12 +9,14 @@ Press 3 thumb keys simultaneously to switch between RGB modes. Receiver module f
 * [jorian-left.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-left.hex)
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
 * [jorian-receiver.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-receiver.hex)
+* [Source code](https://github.com/joric/mitosis/tree/jorian-rgb)
 
 ### QMK firmware
 Added Jian layout (from [KLE](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 Receiver speed changed to 250k baud as well.
 
 * [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
+* [Source code](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian)
 
 ## Instructional Video
 
@@ -39,8 +41,5 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 
 For the rest please read README at https://github.com/reversebias/mitosis
 
-## Source code
-
-* [Radio firmware for the halves and receiver](https://github.com/joric/mitosis/tree/jorian-rgb) (250K baud for 3.3V Pro Micro)
-* [QMK firmware for the Mitosis Receiver](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250K baud, Jian Layout)
+## References
 * [Incomplete Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (does not work yet)
