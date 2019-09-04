@@ -41,6 +41,6 @@ For the rest please read README at https://github.com/reversebias/mitosis
 
 ## Source code
 
-* [Mitosis firmware for the halves and Mitosis receiver](https://github.com/joric/mitosis/tree/jorian-rgb)
-* [QMK firmware](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian)
+* [Radio firmware for the halves and receiver](https://github.com/joric/mitosis/tree/jorian-rgb)
+* [QMK firmware for the Mitosis Receiver](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian)
 * [Incomplete Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (does not work yet)
