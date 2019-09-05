@@ -27,7 +27,7 @@ This is where layout lives. See the [[Layout]] article for the reference.
 
 To flash QMK, briefly short RST and GND on Pro Micro and run this (COM11 for example):
 ```bash
-avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:mitosis_jorian.hex
+avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 ```
 
 * [Source code](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250k baud as well, build with `make mitosis:jorian`)
