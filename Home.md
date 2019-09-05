@@ -1,9 +1,5 @@
 Welcome to the jorian wiki!
 
-## Gallery
-
-Lots (!) of pictures: https://imgur.com/a/ox6qtGx
-
 ## Jorian RGB firmware
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro)
@@ -54,4 +50,5 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 ```
 
 ## References
+* Lots (!) of pictures: https://imgur.com/a/ox6qtGx
 * [Incomplete Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (does not work yet - no RGB support, no layout support)
