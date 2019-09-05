@@ -18,7 +18,7 @@ Press 3 thumb keys simultaneously to switch between RGB modes.
 See uploading instructions here: https://github.com/reversebias/mitosis
 
 ### QMK firmware
-This is where layout lives. Added Jian layout (from [KLE](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
+This is where layout lives. See the [[Layout]] article for the reference.
 
 * [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
 * [Source code](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250k baud as well, build with `make mitosis:jorian`)
