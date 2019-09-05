@@ -1,6 +1,8 @@
 Welcome to the jorian wiki!
 
-Check out the Jorian gallery first (lots of pictures!): https://imgur.com/a/ox6qtGx
+## Gallery
+
+Lots of pictures (!): https://imgur.com/a/ox6qtGx
 
 ## Jorian RGB firmware
 
