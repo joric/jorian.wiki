@@ -1,8 +1,6 @@
 ## Software layout
 
-Mind that Jorian RGB uses its own hardware shortcut to switch between RGB modes:
-
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd>
+Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> to switch between RGB modes (Jorian RGB).
 
 ![](https://kle-render.herokuapp.com/api/390e5db8d649b006c32a5c49d4c82dab)
 
