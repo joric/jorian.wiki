@@ -51,4 +51,5 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 
 ## References
 * https://imgur.com/a/ox6qtGx lots (!) of pictures
+* https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015
 * [Incomplete Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (does not work yet - no RGB support, no layout support)
