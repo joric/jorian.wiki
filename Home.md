@@ -15,6 +15,8 @@ Press 3 thumb keys simultaneously to switch between RGB modes.
 * [jorian-receiver.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-receiver.hex)
 * [Source code](https://github.com/joric/mitosis/tree/jorian-rgb) (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support for 3.3V Pro Micros)
 
+See instructions here: https://github.com/reversebias/mitosis
+
 ### QMK firmware
 This is where layout lives. Added Jian layout (from [KLE](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
@@ -23,7 +25,7 @@ This is where layout lives. Added Jian layout (from [KLE](http://www.keyboard-la
 
 To flash QMK, briefly connect RST and GND on Pro Micro and run this (COM11 for example):
 
-`avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:mitosis_jorian.hex`.
+`avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:mitosis_jorian.hex`
 
 ## Instructional Video
 
@@ -45,8 +47,6 @@ cd %~dp0
 openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 -c init -c "reset halt" -c "flash write_image erase %file:\=/%" -c "reset" -c exit
 ```
-
-For the rest please read README at https://github.com/reversebias/mitosis
 
 ## References
 * [Incomplete Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (does not work yet - no RGB support, no layout support)
