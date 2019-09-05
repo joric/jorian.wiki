@@ -1,5 +1,7 @@
 Welcome to the jorian wiki!
 
+Check out the Jorian gallery first (lots of pictures!): https://imgur.com/a/ox6qtGx
+
 ## Jorian RGB firmware
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro)
