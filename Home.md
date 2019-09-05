@@ -16,10 +16,12 @@ Press 3 thumb keys simultaneously to switch between RGB modes.
 * [Source code](https://github.com/joric/mitosis/tree/jorian-rgb) (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support for 3.3V Pro Micros)
 
 ### QMK firmware
-Added Jian layout (from [KLE](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
+This is where layout lives. Added Jian layout (from [KLE](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
 * [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
 * [Source code](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250k baud as well, build with `make mitosis:jorian`)
+
+To flash QMK, briefly short RST and GND and run `avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:mitosis_jorian.hex`.
 
 ## Instructional Video
 
