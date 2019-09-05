@@ -15,7 +15,7 @@ Press 3 thumb keys simultaneously to switch between RGB modes.
 * [jorian-receiver.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-receiver.hex)
 * [Source code](https://github.com/joric/mitosis/tree/jorian-rgb) (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support for 3.3V Pro Micros)
 
-See instructions here: https://github.com/reversebias/mitosis
+See uploading instructions here: https://github.com/reversebias/mitosis
 
 ### QMK firmware
 This is where layout lives. Added Jian layout (from [KLE](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
