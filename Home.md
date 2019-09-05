@@ -21,7 +21,7 @@ This is where layout lives. Added Jian layout (from [KLE](http://www.keyboard-la
 * [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
 * [Source code](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250k baud as well, build with `make mitosis:jorian`)
 
-To flash QMK, trigger RST and GND on Pro Micro and run this (COM11 for example, peek yours in device manager):
+To flash QMK, short RST and GND on Pro Micro and run this (COM11 can vary):
 
 `avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:mitosis_jorian.hex`.
 
