@@ -1,6 +1,6 @@
 Please refer to https://github.com/joric/jorian/issues/1
 
-#### Version 1.0 issues
+#### Version 1.0 PCB issues
 
 * Breakable parts are hard to break without incisions, need mouse bites (plate cutouts too)
 * If you're soldering side parts without double row headers, solder might leak to the other side
