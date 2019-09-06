@@ -17,7 +17,7 @@ See uploading instructions here: https://github.com/reversebias/mitosis
 * [Source code](https://github.com/joric/mitosis/tree/jorian-rgb) (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support for 3.3V Pro Micros)
 
 ### QMK firmware
-This is where layout lives. See the [[Layout]] article for the reference.
+This is where the whole keyboard layout lives. See the [[Layout]] article for the reference.
 
 * [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
 
