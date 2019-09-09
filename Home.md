@@ -12,7 +12,7 @@ Press 3 thumb keys simultaneously to switch between RGB modes.
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
 * [jorian-receiver.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-receiver.hex)
 
-See uploading instructions here: https://github.com/reversebias/mitosis
+See uploading instructions here: https://github.com/reversebias/mitosis or here https://github.com/joric/bluetosis/wiki/Uploading
 
 * [Source code](https://github.com/joric/mitosis/tree/jorian-rgb) (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support for 3.3V Pro Micros)
 
