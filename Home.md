@@ -8,7 +8,7 @@ You need both Radio (for the halves and the receiver) and QMK firmware (for the 
 
 ### Radio firmware
 
-Press 3 thumb keys to switch RGB modes. First LED in the strip blinks blue on power on. 
+Press 3 thumb keys to toggle RGB modes. First LED in the strip blinks blue on power on. 
 
 * [jorian-left.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-left.hex)
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
