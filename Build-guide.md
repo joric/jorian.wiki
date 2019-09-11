@@ -1,6 +1,6 @@
 # Versions
 
-* Basic version (recommended, uses CR2032 battery, lasts longer, Mitosis with extra keys)
+* Basic version - recommended (uses CR2032 battery, lasts longer, Mitosis with extra keys)
 * Jorian RGB (LEDs + Li-Po LIR2032 + Chargers) - not recommended (drains the battery realy fast)
 
 # Soldering
