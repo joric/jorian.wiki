@@ -12,7 +12,7 @@
 
 ## Jorian RGB
 
-* Solder charger jumpers on the bottom plate (check all the traces)
+* Solder charger jumpers on the bottom plate (check all the traces with multimeter)
 * Solder charger jumpers on the top plate (for the battery)
 * Solder chargers (03962A, file them if needed), solder B+ and B- pins
 * Solder plates together
