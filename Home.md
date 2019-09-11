@@ -4,9 +4,6 @@ Welcome to the jorian wiki!
 
 LIR2032 Li-Po is chargeable. Chargers used are 4.2V 03962A (red LED means power on, blue means fully charged).
 First LED in the strip blinks blue on keyboard power on. 
-
-Press 3 thumb keys, <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> simultaneously to switch between RGB modes. 
-
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro)
 
 ### Radio firmware
@@ -14,6 +11,8 @@ You need both Radio (for the halves and the receiver) and QMK firmware (for the 
 * [jorian-left.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-left.hex)
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
 * [jorian-receiver.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-receiver.hex)
+
+Press 3 thumb keys, <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> simultaneously to switch between RGB modes. 
 
 See uploading instructions here: https://github.com/joric/bluetosis/wiki/Uploading (do not flash softdevice, because it's not Bluetooth, it uses Nordic proprietary Gazell protocol)
 
