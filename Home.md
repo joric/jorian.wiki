@@ -28,7 +28,7 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 
 * [Source code](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250k baud as well, build with `make mitosis:jorian`)
 
-LEDs require frequent charging (03962A chargers, red LED - power on, blue LED - fully charged).
+LEDs require frequent charging (03962A chargers, red LED is power on, blue LED is fully charged).
 
 ## Instructional Video
 
