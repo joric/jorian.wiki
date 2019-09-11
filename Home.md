@@ -4,8 +4,8 @@ Welcome to the jorian wiki!
 
 * LEDs require charging (03962A chargers, red LED is power on, blue LED is fully charged).
 * Press 3 thumb keys to toggle RGB modes (hardware shortcut, you can't change it in QMK).
-* First LED in the strip blinks blue on power on. 
 * Receiver is built from 3.3V Pro Micro (no level shifters) and [BlueMicro51](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) (by [/u/jpconstantineau](https://www.reddit.com/user/jpconstantineau))
+* First LED in the strip blinks blue on power on. 
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
 
