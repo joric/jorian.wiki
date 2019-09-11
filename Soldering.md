@@ -10,7 +10,7 @@ Mind that 03962A chargers don't have power selector so they don't work without t
 ## Soldering
 
 * Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
-* Solder battery holders (solder battery pad jumpers, if you insert battery between pcbs)
+* Solder battery holders (solder battery pad jumpers, if you don't want the holders)
 * Solder the Bluetooth modules
 * Solder battery OR Li-Po jumpers (both sides), solder i2c jumpers (facing up side)
 
