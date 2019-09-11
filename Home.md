@@ -2,6 +2,8 @@ Welcome to the jorian wiki!
 
 ## Jorian RGB
 
+LEDs consume a lot, so there are 4.2V 03962A chargers (red LED means power on, blue means fully charged).
+
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
 
 ### Radio firmware
