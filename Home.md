@@ -1,12 +1,16 @@
 Welcome to the jorian wiki!
 
-## Jorian RGB firmware
+## Jorian RGB
+
+LIR2032 Li-Po is chargeable. Chargers used are 4.2V 03962A (red LED means power on, blue means fully charged).
+
+Press 3 thumb keys (<kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd>) simultaneously to switch between RGB modes. 
+
+First LED in the strip blinks blue on keyboard power on. 
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro)
 
 ### Radio firmware
-
-Press 3 thumb keys simultaneously to switch between RGB modes. 
 
 * [jorian-left.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-left.hex)
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
