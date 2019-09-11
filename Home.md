@@ -7,11 +7,11 @@ Welcome to the jorian wiki!
 * Receiver is built from [BlueMicro51](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) board and 3.3V Pro Micro (no level shifters)
 * First LED in the strip blinks blue on power on
 
-## Firmware
+### Firmware
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
 
-### Radio firmware
+#### Radio firmware
 
 * [jorian-left.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-left.hex)
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
@@ -21,7 +21,7 @@ See uploading instructions here: https://github.com/joric/bluetosis/wiki/Uploadi
 
 * [Source code](https://github.com/joric/mitosis/tree/jorian-rgb) (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support for 3.3V Pro Micros)
 
-### QMK firmware
+#### QMK firmware
 This is the software layout (for the Pro Micro). See the [[Layout]] article for the reference.
 
 * [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
