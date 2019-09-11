@@ -2,12 +2,13 @@ Welcome to the jorian wiki!
 
 ## Jorian RGB
 
+LEDs require frequent charging (03962A chargers, red LED is power on, blue LED is fully charged).
+
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
 
 ### Radio firmware
 
 Press 3 thumb keys simultaneously to switch RGB modes. First LED blinks blue on power on. 
-LEDs require frequent charging (03962A chargers, red LED is power on, blue LED is fully charged).
 
 * [jorian-left.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-left.hex)
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
