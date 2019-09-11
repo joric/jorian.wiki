@@ -2,7 +2,6 @@ Welcome to the jorian wiki!
 
 ## Jorian RGB
 
-LEDs consume a lot, so there are 4.2V 03962A chargers (red LED means power on, blue means fully charged).
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
 
 ### Radio firmware
@@ -28,6 +27,8 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 ```
 
 * [Source code](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250k baud as well, build with `make mitosis:jorian`)
+
+LEDs consume a lot, so there are 4.2V 03962A chargers (red LED means power on, blue means fully charged).
 
 ## Instructional Video
 
