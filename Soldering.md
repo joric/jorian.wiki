@@ -33,4 +33,4 @@ Also see the gallery for the Li-Po charger jumpers:
 
 ## References
 
-* https://imgur.com/a/ox6qtGx Jorian pictures on Imgur
+* https://imgur.com/a/ox6qtGx Jorian pictures gallery on Imgur
