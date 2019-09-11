@@ -5,7 +5,7 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 * Jorian Basic - recommended (uses CR2032 battery, lasts longer, Mitosis with extra keys)
 * Jorian RGB (LEDs + Li-Po LIR2032 + Chargers) - not recommended (drains the battery realy fast)
 
-# Soldering
+## Soldering
 
 * Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
 * Solder battery holders (solder battery pad jumpers, if you insert battery between pcbs)
