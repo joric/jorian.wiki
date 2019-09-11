@@ -5,7 +5,7 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 * Jorian Basic - recommended (uses CR2032 battery, lasts longer, Mitosis with extra keys)
 * Jorian RGB (LEDs + LIR2032 + chargers) - not recommended (drains the battery really fast)
 
-Mind that 03962A chargers don't have power source selector so they don't work without battery.
+Mind that 03962A chargers don't have power selector so they don't work without the battery.
 
 ## Soldering
 
