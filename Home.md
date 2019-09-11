@@ -1,6 +1,6 @@
 Welcome to the jorian wiki!
 
-## Jorian RGB Firmware
+## Jorian RGB
 
 LEDs require frequent charging (03962A chargers, red LED is power on, blue LED is fully charged).
 
