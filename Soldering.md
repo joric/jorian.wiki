@@ -13,12 +13,14 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 4. Solder i2c jumpers
 5. Solder battery OR lipo jumpers
 
-## Jorian RGB
+Next steps are Jorian RGB only:
+
 6. Solder 3.3V regulator and capacitors (see Kicad)
 7. Solder charger jumpers on the bottom plate (check all the traces with multimeter)
 8. Solder charger jumpers on the top plate (for the battery)
 9. Solder chargers (03962A, file them if needed), solder B+ and B- pins
 10. Solder top and bottom together via B+ and B- pins
+11. Solder LEDs (22 sk6812mini leds for each side, see pictures for reference)
 
 ![](https://i.imgur.com/8HH0nLw.png)
 
