@@ -10,7 +10,7 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 * Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
 * Solder battery holders (solder battery pad jumpers, if you insert battery between pcbs)
 * Solder the Bluetooth modules
-* Solder battery OR Li-Po jumpers, solder i2c jumpers
+* Solder battery OR Li-Po jumpers (both sides), solder i2c jumpers (facing up side)
 
 Next steps are for Jorian RGB only:
 
