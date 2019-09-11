@@ -3,10 +3,9 @@ Welcome to the jorian wiki!
 ## Jorian RGB
 
 LIR2032 Li-Po is chargeable. Chargers used are 4.2V 03962A (red LED means power on, blue means fully charged).
-
-Press 3 thumb keys (<kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd>) simultaneously to switch between RGB modes. 
-
 First LED in the strip blinks blue on keyboard power on. 
+
+Press 3 thumb keys, <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> simultaneously to switch between RGB modes. 
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro)
 
