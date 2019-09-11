@@ -30,3 +30,7 @@ Also see the gallery for the Li-Po charger jumpers:
 * [Left top plate](https://i.imgur.com/A1xyRWA.jpg)
 * [Right top plate](https://i.imgur.com/XuNksij.jpg)
 * [Left and right PCBs](https://i.imgur.com/m4YsL9f.jpg)
+
+## References
+
+* https://imgur.com/a/ox6qtGx Jorian pictures on Imgur
