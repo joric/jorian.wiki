@@ -11,7 +11,7 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 * Solder battery holders before soldering the modules (or not, if you insert battery between pcbs)
 * Solder the Bluetooth modules
 * Solder i2c jumpers
-* Solder battery OR lipo jumpers
+* Solder battery OR Li-Po jumpers
 
 Next steps are for Jorian RGB only:
 
