@@ -7,20 +7,20 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 
 # Soldering
 
-1. Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
-2. Solder battery holders before soldering the modules (or not, if you insert battery between pcbs)
-3. Solder the Bluetooth modules
-4. Solder i2c jumpers
-5. Solder battery OR lipo jumpers
+* Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
+* Solder battery holders before soldering the modules (or not, if you insert battery between pcbs)
+* Solder the Bluetooth modules
+* Solder i2c jumpers
+* Solder battery OR lipo jumpers
 
-Next steps are Jorian RGB only:
+Next steps are for Jorian RGB only:
 
-6. Solder 3.3V regulator and capacitors (see Kicad)
-7. Solder charger jumpers on the bottom plate (check all the traces with multimeter)
-8. Solder charger jumpers on the top plate (for the battery)
-9. Solder chargers (03962A, file them if needed), solder B+ and B- pins
-10. Solder top and bottom together via B+ and B- pins
-11. Solder LEDs (22 sk6812mini leds for each side, see pictures for reference)
+* Solder LEDs (22 sk6812mini LEDs for each side, see pictures for reference)
+* Solder 3.3V regulator and capacitors (see Kicad)
+* Solder charger jumpers on the bottom plate (check all the traces with multimeter)
+* Solder charger jumpers on the top plate (for the battery)
+* Solder chargers (03962A, file them if needed), solder B+ and B- pins
+* Solder top and bottom together via B+ and B- pins
 
 ![](https://i.imgur.com/8HH0nLw.png)
 
