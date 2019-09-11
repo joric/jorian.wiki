@@ -10,7 +10,7 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 1. Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
 2. Solder battery holders before soldering the modules (or not, if you insert battery between pcbs)
 3. Solder the Bluetooth modules
-4. Solder i2c jumpers
+4. Solder i2c jumpers, solder battery OR lipo jumpers
 
 ## Jorian RGB
 
