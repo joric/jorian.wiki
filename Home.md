@@ -35,8 +35,6 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 Receiver is built from [BlueMicro51](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) (by [/u/jpconstantineau](https://www.reddit.com/user/jpconstantineau))
 and 3.3V Pro Micro (no level shifters).
 
-Chargers used are 4.2V 03962A (red LED means power on, blue means fully charged).
-
 ### build.cmd from the video:
 ```bat
 @echo off
