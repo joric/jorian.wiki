@@ -1,14 +1,15 @@
 Welcome to the jorian wiki!
 
-## Jorian RGB
+## Jorian RGB Firmware
 
-LEDs require frequent charging (03962A chargers, red LED is power on, blue LED is fully charged).
+* LEDs require frequent charging (03962A chargers, red LED is power on, blue LED is fully charged).
+* Press 3 thumb keys to toggle RGB modes (hardware shortcut, you can't change it in QMK).
+* First LED in the strip blinks blue on power on. 
+* Receiver is built from 3.3V Pro Micro (no level shifters) and [BlueMicro51](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) (by [/u/jpconstantineau](https://www.reddit.com/user/jpconstantineau))
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
 
 ### Radio firmware
-
-Press 3 thumb keys to toggle RGB modes. First LED in the strip blinks blue on power on. 
 
 * [jorian-left.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-left.hex)
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
@@ -33,9 +34,6 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 ## Instructional Video
 
 [![](http://img.youtube.com/vi/Uoy7foopaZE/0.jpg)](https://youtu.be/Uoy7foopaZE)
-
-Receiver is built from [BlueMicro51](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) (by [/u/jpconstantineau](https://www.reddit.com/user/jpconstantineau))
-and 3.3V Pro Micro (no level shifters).
 
 ### build.cmd from the video:
 ```bat
