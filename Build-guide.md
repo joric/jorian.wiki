@@ -7,17 +7,17 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 
 # Soldering
 
-* Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
-* Solder battery holders before soldering the modules (or not, if you insert battery between pcbs)
-* Solder the Bluetooth modules
-* Solder i2c jumpers
+1. Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
+2. Solder battery holders before soldering the modules (or not, if you insert battery between pcbs)
+3. Solder the Bluetooth modules
+4. Solder i2c jumpers
 
 ## Jorian RGB
 
-* Solder charger jumpers on the bottom plate (check all the traces with multimeter)
-* Solder charger jumpers on the top plate (for the battery)
-* Solder chargers (03962A, file them if needed), solder B+ and B- pins
-* Solder top and bottom together via B+ and B- pins
+5. Solder charger jumpers on the bottom plate (check all the traces with multimeter)
+6. Solder charger jumpers on the top plate (for the battery)
+7. Solder chargers (03962A, file them if needed), solder B+ and B- pins
+8. Solder top and bottom together via B+ and B- pins
 
 ![](https://i.imgur.com/8HH0nLw.png)
 
