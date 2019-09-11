@@ -4,7 +4,7 @@ Welcome to the jorian wiki!
 
 Press 3 thumb keys simultaneously to switch RGB modes. First LED blinks blue on power on. 
 
-LIR2032 Li-Po is chargeable. Chargers used are 4.2V 03962A (red LED means power on, blue means fully charged).
+Chargers used are 4.2V 03962A (red LED means power on, blue means fully charged).
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
 
