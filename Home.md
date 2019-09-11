@@ -2,7 +2,7 @@ Welcome to the jorian wiki!
 
 ## Jorian RGB
 
-Press 3 thumb keys simultaneously to switch between RGB modes. First LED in the strip blinks blue on power on. 
+Press 3 thumb keys simultaneously to switch between RGB modes. First LED blinks blue on power on. 
 
 LIR2032 Li-Po is chargeable. Chargers used are 4.2V 03962A (red LED means power on, blue means fully charged).
 
