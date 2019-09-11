@@ -15,7 +15,7 @@
 * Solder charger jumpers on the bottom plate (check all the traces with multimeter)
 * Solder charger jumpers on the top plate (for the battery)
 * Solder chargers (03962A, file them if needed), solder B+ and B- pins
-* Solder plates together via B+ and B- pins
+* Solder top and bottom together via B+ and B- pins
 
 ![](https://i.imgur.com/8HH0nLw.png)
 
