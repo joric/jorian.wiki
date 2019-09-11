@@ -16,7 +16,7 @@ Mind that 03962A chargers don't have power selector so they don't work without t
 
 Next steps are for Jorian RGB only:
 
-* Solder LEDs (22 sk6812mini LEDs for each side, see pictures for reference)
+* Solder LEDs (22 sk6812mini LEDs for each side, see [pictures](https://imgur.com/a/ox6qtGx) for the reference)
 * Solder 3.3V regulator (SOT23-5) and two 10 uF capacitors (see Kicad)
 * Solder charger jumpers on the bottom plate (check all the traces with multimeter)
 * Solder charger jumpers on the top plate (for the battery)
