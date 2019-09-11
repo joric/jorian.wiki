@@ -7,6 +7,7 @@ You need both Radio (for the halves and the receiver) and QMK firmware (for the 
 ### Radio firmware
 
 Press 3 thumb keys simultaneously to switch RGB modes. First LED blinks blue on power on. 
+LEDs require frequent charging (03962A chargers, red LED is power on, blue LED is fully charged).
 
 * [jorian-left.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-left.hex)
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
@@ -27,8 +28,6 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 ```
 
 * [Source code](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250k baud as well, build with `make mitosis:jorian`)
-
-LEDs require frequent charging (03962A chargers, red LED is power on, blue LED is fully charged).
 
 ## Instructional Video
 
