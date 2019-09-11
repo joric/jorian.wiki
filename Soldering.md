@@ -11,7 +11,7 @@ Mind that 03962A chargers don't have power selector so they don't work without t
 
 * Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
 * Solder battery holders (or battery pad jumpers if you want battery between the PCBs)
-* Solder the Bluetooth modules
+* Solder the YJ-14015 Bluetooth modules
 * Solder battery OR Li-Po jumpers (both sides), solder i2c jumpers (facing up side)
 
 Next steps are for Jorian RGB only:
