@@ -2,13 +2,11 @@ Welcome to the jorian wiki!
 
 ## Jorian RGB
 
-Press 3 thumb keys simultaneously to switch RGB modes. First LED blinks blue on power on. 
-
-Chargers used are 4.2V 03962A (red LED means power on, blue means fully charged).
-
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
 
 ### Radio firmware
+
+Press 3 thumb keys simultaneously to switch RGB modes. First LED blinks blue on power on. 
 
 * [jorian-left.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-left.hex)
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
@@ -36,6 +34,8 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 
 Receiver is built from [BlueMicro51](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) (by [/u/jpconstantineau](https://www.reddit.com/user/jpconstantineau))
 and 3.3V Pro Micro (no level shifters).
+
+Chargers used are 4.2V 03962A (red LED means power on, blue means fully charged).
 
 ### build.cmd from the video:
 ```bat
