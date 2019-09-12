@@ -18,18 +18,12 @@ Next steps are for Jorian RGB only:
 
 * Solder LEDs (22 sk6812mini LEDs for each side, see [pictures](https://imgur.com/a/ox6qtGx) for the reference)
 * Solder 3.3V regulator (SOT23-5) and two 10 uF capacitors (see Kicad)
-* Solder charger jumpers on the bottom plate (check all the traces with multimeter)
-* Solder charger jumpers on the top plate (for the battery)
+* Solder charger jumpers on the bottom plate ([Left and right PCBs](https://i.imgur.com/m4YsL9f.jpg))
+* Solder charger jumpers on the top plate for the battery ([left](https://i.imgur.com/A1xyRWA.jpg) and [right](https://i.imgur.com/XuNksij.jpg) plates)
 * Solder chargers (03962A, file them if needed), solder B+ and B- pins
 * Solder top and bottom plates together via B+ and B- pins
 
 ![](https://i.imgur.com/8HH0nLw.png)
-
-Also see the gallery for the Li-Po charger jumpers:
-
-* [Left top plate](https://i.imgur.com/A1xyRWA.jpg)
-* [Right top plate](https://i.imgur.com/XuNksij.jpg)
-* [Left and right PCBs](https://i.imgur.com/m4YsL9f.jpg)
 
 ## References
 
