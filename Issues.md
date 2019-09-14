@@ -26,7 +26,7 @@ It could be problematic but possible to cut through the VCC line for LEDs and to
 
 Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
-![](https://i.imgur.com/fsX1edc.jpg)
+![](https://i.imgur.com/UdTRv5C.jpg)
 
 1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
 2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, interferes with deep sleep. FAIL.
