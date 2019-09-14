@@ -12,5 +12,4 @@ Please refer to https://github.com/joric/jorian/issues/1
 
 Battery could leak from LEDs (apparently there's still current when LEDs are off).
 You could desolder LEDs to fix this problem. All RGB Keyboards are affected (Corne, Helidox, etc.)
-
 LED's should have a dedicated power line that could be switched off (e.g. with with mosfet).
