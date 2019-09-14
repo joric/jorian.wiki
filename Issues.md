@@ -17,5 +17,5 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, ws281
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
 
 LED's should have a dedicated power line that could be switched off (e.g. with with mosfet).
-You could desolder LEDs to fix this problem.
+You could also desolder LEDs so the keyboard won't draw more than it needed for the keymatrix.
 
