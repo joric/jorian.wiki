@@ -20,7 +20,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, ws281
 
 You could desolder LEDs so the keyboard won't draw more than the original Mitosis keyboard.
 
-### Add a power switch
+### Add a power switching circuit
 
 It could be problematic but possible to cut through the VCC line for LEDs and to route a digital pin.
 
