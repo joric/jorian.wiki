@@ -28,7 +28,7 @@ Here's a VCC net you could try just cutting the traces but watch the SWD connect
 
 ![](https://i.imgur.com/fR9kaEF.jpg)
 
-Circuitjs simulation: http://tinyurl.com/y4zxoq2r
+Circuitjs simulation for the power switch: http://tinyurl.com/y4zxoq2r
 
 ![](https://i.imgur.com/UdTRv5C.jpg)
 
