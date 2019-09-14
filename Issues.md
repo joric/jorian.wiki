@@ -7,3 +7,9 @@ Please refer to https://github.com/joric/jorian/issues/1
 * Small clearance between switch pads in footprints (works fine, maybe fix in next version)
 * Li-Po charger mounting holes are about 0.1mm off (not really a problem, but could be fixed)
 * Li-Po solder jumpers on the back side of the PCB are messed up (fixable with wire jumpers)
+
+#### Battery leak
+
+Battery could leak from LEDs (apparently there's still current when LEDs are off).
+You could desolder LEDs to fix this problem. All RGB Keyboards are affected (Corne, Helidox, etc.)
+PCB should have a dedicated power line that could be switched off (e.g. with with mosfet).
