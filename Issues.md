@@ -23,8 +23,6 @@ Possible scheme mod (LVCC is a dedicated LED VCC line, digital POWER_PIN switche
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
-Possible substitites (IC keys): STMPS2141, BSP78.
-
 Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
 1. Single N-MOS (Si2036) disconnects GND, there's no room for another GND.
@@ -33,4 +31,4 @@ Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
 ![](https://i.imgur.com/fsX1edc.jpg)
 
-
+Possible substitites (IC keys/power switch): STMPS2141, BSP78.
