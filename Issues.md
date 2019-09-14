@@ -31,4 +31,4 @@ Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
 ![](https://i.imgur.com/fsX1edc.jpg)
 
-Possible substitites (IC keys/power switch): STMPS2141, BSP78.
+Possible substitites (IC key/power switch): STMPS2141, BSP78.
