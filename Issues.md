@@ -27,6 +27,8 @@ Possible scheme mod (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with 
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
+The problem is it's hard to find exact point to cut in and you'd need to wire a digital pin.
+
 Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
 1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
