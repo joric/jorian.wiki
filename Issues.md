@@ -31,4 +31,4 @@ Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
 ![](https://i.imgur.com/fsX1edc.jpg)
 
-Possible substitites (IC key/power switch): [STMPS2141](https://www.aliexpress.com/item/32706759568.html), [BSP78](https://www.aliexpress.com/item/32903716707.html).
+Possible substitite (IC key/power switch): [STMPS2141](https://www.aliexpress.com/item/32706759568.html).
