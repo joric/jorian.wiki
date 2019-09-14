@@ -27,7 +27,7 @@ Possible scheme mod (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with 
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
-The problem is it's hard to find exact point to cut in and you'd also need to wire a digital pin.
+The problem is it's hard to find exact point to cut VCC off LEDs (you'd also need to route a digital pin).
 
 Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
