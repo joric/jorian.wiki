@@ -27,7 +27,7 @@ Possible scheme mod (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with 
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
-It could be problematic but possible to cut all VCC traces off LEDs and to route a digital pin.
+It could be problematic but possible to cut in VCC line for LEDs and to route a digital pin.
 
 Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
