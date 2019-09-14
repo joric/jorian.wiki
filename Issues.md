@@ -19,7 +19,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, ws281
 LED's should have a dedicated power line that could be switched off (e.g. with with mosfet).
 You could also desolder LEDs so the keyboard won't draw more than it needed for the keymatrix.
 
-Possible scheme mod (LVCC is a dedicated LED VCC line, digital POWER_PIN switches LVCC on):
+Possible scheme mod (LVCC is LED VCC line, digital POWER_PIN turns on LVCC with logical 1):
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
