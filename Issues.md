@@ -36,7 +36,12 @@ Possible scheme mod (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with 
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
-Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended), AP2821 STMPS2151 RT9711
+Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended)
+
+![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
+
+G5243A substitutes: 
+AP2821 STMPS2151 RT9711
 STMPS2141, 51, 61, 71
 FPF2123-FPF2125
 TPS2041B, 2051B
