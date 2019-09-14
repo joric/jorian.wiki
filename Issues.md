@@ -31,4 +31,4 @@ Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
 ![](https://i.imgur.com/fsX1edc.jpg)
 
-Possible substitite (IC key/power switch): [STMPS2141](https://www.aliexpress.com/item/32706759568.html).
+Possible substitite (IC key/power switch): STMPS2151STR.
