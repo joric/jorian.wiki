@@ -25,7 +25,7 @@ Possible scheme mod (LVCC is a dedicated LED VCC line, digital POWER_PIN switche
 
 Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
-1. Single N-MOSFET (Si2036) disconnects GND, there's no room for another GND. FAIL.
+1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
 2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, interferes with deep sleep. FAIL.
 3. Two mosfets and a resistor connected in series should work just fine.
 
