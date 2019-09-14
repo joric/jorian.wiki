@@ -25,8 +25,8 @@ Possible scheme mod (LVCC is a dedicated LED VCC line, digital POWER_PIN switche
 
 Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
-1. Single N-MOS (Si2036) won't work because it disconnects GND, there's no room for another GND
-2. Single P-MOS (AO3047) won't work because it disconnects VCC at logical 1 (we need deep sleep)
+1. Single N-MOS (Si2036) disconnects GND, there's no room for another GND
+2. Single P-MOS (AO3047) disconnects VCC at logical 1 (we need deep sleep)
 3. Two mosfets and a resistor connected as above should work just fine.
 
 ![](https://i.imgur.com/fsX1edc.jpg)
