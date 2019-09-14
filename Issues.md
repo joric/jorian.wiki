@@ -22,11 +22,6 @@ You could desolder LEDs so the keyboard won't draw more than the original Mitosi
 
 ### Add a power switching circuit
 
-LED's could have a dedicated power line that could be switched off (e.g. with with MOSFET).
-Possible scheme mod (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
-
-![](https://i.imgur.com/fe5iJWG.jpg)
-
 It could be problematic but possible to cut through the VCC line for LEDs and to route a digital pin.
 
 Circuitjs simulation: http://tinyurl.com/y4zxoq2r
@@ -36,6 +31,10 @@ Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
 2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, interferes with deep sleep. FAIL.
 3. We need a **high-side switch with active-high enable pin**, as in two mosfets and a resistor.
+
+Possible scheme mod (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
+
+![](https://i.imgur.com/fe5iJWG.jpg)
 
 Possible single-case SOT-23 substitite: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended), AP2821 STMPS2151 RT9711
 STMPS2141, 51, 61, 71
