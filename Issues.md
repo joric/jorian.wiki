@@ -31,4 +31,36 @@ Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
 ![](https://i.imgur.com/fsX1edc.jpg)
 
-Possible substitite (IC key/power switch): AP2821, STMPS2151, [G5243A](https://www.aliexpress.com/item/32906275427.html).
+Single SOT-23 substitite (high-side power switch): [G5243A](https://www.aliexpress.com/item/32906275427.html) (vanxy store, recommended), AP2821, STMPS2151.
+```
+1) RT9711
+2) STMPS2141, 51, 61, 71
+3) FPF2123-FPF2125
+4) TPS2041B, 2051B
+5) RT9167
+6) G5244
+7) G5250
+8) RT9724
+9) G5241
+10) G5242, 5243
+11) NCP380
+12) FP6861
+13) RT9706
+14) AAT4612
+15) AAT4250
+16) AAT4610
+17) AAT4618
+18) NCT3521U
+19) MIC5214
+20) RT9702
+21) PI5PD2051B, 41B
+22) PI5PD2061, 65
+23) R5524N
+24) LN9701
+25) AOZ1310
+26) YF9001
+27) SiP4610
+28) AAT4614
+29) R5523N
+30) SC1301A/B
+```
