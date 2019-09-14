@@ -23,11 +23,11 @@ You could desolder LEDs so the keyboard won't draw more than the original Mitosi
 ### Add a power switching circuit
 
 LED's could have a dedicated power line that could be switched off (e.g. with with MOSFET).
-Possible scheme mod (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with a logical 1):
+Possible scheme mod (LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1):
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
-It could be problematic but possible to cut in VCC line for LEDs and to route a digital pin.
+It could be problematic but possible to cut through the VCC line for LEDs and to route a digital pin.
 
 Circuitjs simulation: http://tinyurl.com/y4zxoq2r
 
