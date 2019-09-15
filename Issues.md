@@ -44,17 +44,9 @@ Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/ite
 
 ![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
 
-G5243A substitutes: 
-AP2821 STMPS2151 RT9711
-STMPS2141, 51, 61, 71
-FPF2123-FPF2125
-TPS2041B, 2051B
-RT9167
-G5244
-G5250
-RT9724
-G5241
-G5242, 5243
+G5243A substitutes (high-side switch with active-high enable pin*): AP2821, RT9724.
+Possible substitutes (different pinout):
+RT9711
 NCP380
 FP6861
 RT9706
