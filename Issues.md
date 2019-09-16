@@ -22,7 +22,7 @@ You could desolder LEDs so the keyboard won't draw more than the original Mitosi
 
 #### Add a power switching circuit
 
-It could be problematic but possible to cut through the VCC line for LEDs and to route a digital pin.
+It could be problematic but possible to cut through the VCC line for LEDs and to add a digital switch.
 
 You could try just cutting LEDs off VCC net instead of desoldering them (either one or both cuts):
 
