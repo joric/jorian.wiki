@@ -26,7 +26,7 @@ It could be problematic but possible to cut through the VCC line for LEDs and to
 
 Here's a VCC net you could try just cut VCC line off and solder jumper wires where needed:
 
-![](https://i.imgur.com/fR9kaEF.jpg)
+![](https://i.imgur.com/bR6lQ2V.jpg)
 
 Circuitjs simulation for the power switch: http://tinyurl.com/y4zxoq2r
 
