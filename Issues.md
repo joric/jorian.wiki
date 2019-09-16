@@ -70,7 +70,7 @@ SC1301A/B.
 
 Power pin can be turned on and off with a modified firmware for the keyboard halves:
 ```cpp
-#define POWER_PIN 11 // free pins on both sides are 11, 12, 20
+#define POWER_PIN 20
 nrf_gpio_cfg_output(POWER_PIN); // configure output
 nrf_gpio_pin_set(POWER_PIN); // on
 nrf_gpio_pin_clear(POWER_PIN); // off
