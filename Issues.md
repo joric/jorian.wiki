@@ -16,7 +16,7 @@ All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, ws281
 * https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf
 * https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
 
-Possible solutions would be desoldering all leds (it's wireless after all) or adding a power switching circuit.
+Possible solutions would be desoldering ALL leds OR cutting VCC traces (and maybe adding a power switch).
 
 #### Desolder all LEDs
 
