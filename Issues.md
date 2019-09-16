@@ -42,11 +42,11 @@ Possible 2-FET solution (LVCC is LED VCC line, digital POWER_PIN turns LVCC on w
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
-Possible single SOT-23 package solution: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended)
+Possible single SOT-23 package solution (POWER_PIN to EN: [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended)
 
 ![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
 
-With G5243A you should just wire POWER_PIN to EN input. Capacitors are not necessary.
+Capacitors are not necessary.
 
 * G5243A substitutes (high-side switch with active-high enable pin): AP2821, RT9724.
 * Other possible substitutes (different pinout):
