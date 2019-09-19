@@ -10,7 +10,7 @@ Welcome to the jorian wiki!
 ### Firmware
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
-Note that you can also use an unmodified [Mitosis firmware](https://github.com/reversebias/mitosis) (pins are the same).
+Note that you can also use an unmodified [Mitosis firmware](https://github.com/reversebias/mitosis) (pins are the same). There's also an incomplete [Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (no RGB support, no QMK layout support).
 
 #### Radio firmware
 
