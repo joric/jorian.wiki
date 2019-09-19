@@ -10,6 +10,7 @@ Welcome to the jorian wiki!
 ### Firmware
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
+Note that you can also use an unmodified Mitosis firmware (pins are the same).
 
 #### Radio firmware
 
