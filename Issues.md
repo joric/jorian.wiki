@@ -82,6 +82,8 @@ SC1301A/B.
 
 ### Configuring and using power pin
 
+![](https://i.imgur.com/6wPXkEm.png)
+
 Power pin can be turned on and off with a modified firmware for the keyboard halves. Put the code to enable and disable power pin somewhere [here](https://github.com/joric/mitosis/blob/jorian-rgb/mitosis-keyboard-basic/main.c#L121):
 ```cpp
 #define POWER_PIN 20 // unused pin (marked as SWO)
