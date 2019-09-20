@@ -40,8 +40,8 @@ Circuitjs simulation for the power switch: http://tinyurl.com/y4zxoq2r
 
 #### Possible 2-FET solution
 
-* Si2036
-* AO3047
+* Si2036 (N-FET)
+* AO3047 (P-FET)
 * 10K resistor
 
 LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1:
@@ -52,7 +52,7 @@ LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1:
 
 * [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended)
 
-Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT. Capacitors are not necessary.
+Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT (capacitors are not necessary):
 
 ![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
 
