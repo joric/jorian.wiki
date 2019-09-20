@@ -38,19 +38,19 @@ Circuitjs simulation for the power switch: http://tinyurl.com/y4zxoq2r
 2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, interferes with deep sleep. FAIL.
 3. The solution is **high-side switch with active-high enable pin**, as in two mosfets and a resistor.
 
-##### Possible 2-FET solution
+#### Possible 2-FET solution
 
 LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1:
 
 ![](https://i.imgur.com/fe5iJWG.jpg)
 
-##### Possible single SOT-23 package solution
+#### Possible single SOT-23 package solution
 
-[G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended).
+Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT. Capacitors are not necessary.
 
 ![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
 
-Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT. Capacitors are not necessary.
+[G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended).
 
 * G5243A substitutes (high-side switch with active-high enable pin): AP2821, RT9724.
 * Other possible substitutes (different pinout):
