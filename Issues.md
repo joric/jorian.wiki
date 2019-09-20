@@ -90,7 +90,7 @@ nrf_gpio_pin_set(POWER_PIN); // on
 nrf_gpio_pin_clear(POWER_PIN); // off
 ```
 Put the code to to enable and disable power pin somewhere [here](https://github.com/joric/mitosis/blob/jorian-rgb/mitosis-keyboard-basic/main.c#L121):
-```
+```cpp
 rgb_mode = (rgb_mode + 1) % rgb_num_modes();
 if (rgb_mode==0) nrf_gpio_pin_clear(POWER_PIN); else nrf_gpio_pin_set(POWER_PIN);
 ```
