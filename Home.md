@@ -2,13 +2,13 @@ Welcome to the jorian wiki!
 
 ### Version 1.0 (Revision A, Jorian Christmas Edition)
 
-* 100x100mm PCB, made in KiCad, manufactured by Elecrow, $11.46 total for 10 PCBs, including shipping ([Christmas sale](http://www.elecrow.com/blog/free-prototyping-for-christmas-pcb/))
-* YJ-14015 Bluetooth module (costs about $2) or nRF51822-CoreB, 4-pin SWD header for ST-LINK/V2
-* RGB backlighting support (44 LEDs, SK6812mini or 3.5 mm WS2812B, I used a cheap 3535 LED strip)
-* Reversible I2C display (SSD1306) support (mind that there's no much place for it if you're using a battery holder)
-* Reversible 03962A Li-Po charger board support (also supports a separate SOT-23-5 3.3V voltage regulator)
-* CR2032 BS-7 battery holder support (both for CR2032 or LIR2032 if you're using a Li-Po charger)
-* Cherry MX, Low Profile Kailh and ALPS switches support (also can be used as a switch plate)
+* 100x100mm PCB, made in KiCad, manufactured by Elecrow, $11.46 total for 10 PCBs
+* YJ-14015 Bluetooth module (costs about $2) or nRF51822-CoreB, SWD header for ST-LINK/V2
+* RGB backlighting support (44 LEDs, SK6812mini or 3.5 mm WS2812B, I used 3535 LED strip)
+* Reversible I2C display (SSD1306) support (no much place for it if you're using a battery holder)
+* Reversible 03962A Li-Po charger board support (also supports 3.3V voltage regulator)
+* CR2032 BS-7 battery holder support (both for CR2032 or LIR2032 with Li-Po charger)
+* Cherry MX, Low Profile Kailh and ALPS switches support (also can be used as plate)
 
 ## Jorian RGB
 
