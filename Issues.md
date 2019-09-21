@@ -50,13 +50,13 @@ LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1:
 
 #### Possible single SOT-23 package solution
 
-* [G5243A](https://www.aliexpress.com/item/32906275427.html) ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309), recommended)
+* [G5243A](https://www.aliexpress.com/item/32906275427.html) high-side switch with active-high enable pin, recommended)
 
 Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT (capacitors are not necessary):
 
 ![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
 
-* G5243A substitutes (high-side switch with active-high enable pin): AP2821, RT9724.
+* G5243A close substitutes: AP2821, RT9724.
 * Other possible substitutes (different pinout):
 RT9711
 NCP380
