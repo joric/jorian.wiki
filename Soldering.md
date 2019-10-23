@@ -25,6 +25,8 @@ Next steps are for Jorian RGB only:
 
 ![](https://i.imgur.com/8HH0nLw.png)
 
+Solder jumpers are kind of messed up in 1.0 so they should be soldered as follows:
+
 ![](https://i.imgur.com/m4YsL9f.jpg)
 
 ![](https://i.imgur.com/A1xyRWA.jpg)
