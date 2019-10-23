@@ -25,6 +25,12 @@ Next steps are for Jorian RGB only:
 
 ![](https://i.imgur.com/8HH0nLw.png)
 
+![](https://i.imgur.com/m4YsL9f.jpg)
+
+![](https://i.imgur.com/A1xyRWA.jpg)
+
+![](https://i.imgur.com/XuNksij.jpg)
+
 ## References
 
 * https://imgur.com/a/ox6qtGx Jorian pictures gallery on Imgur
