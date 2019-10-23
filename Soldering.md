@@ -25,7 +25,7 @@ Next steps are for Jorian RGB only:
 
 ![](https://i.imgur.com/8HH0nLw.png)
 
-Charger jumpers are kind of messed up in 1.0, solder as below (Li-Po version only):
+Solder jumpers are kind of messed up in 1.0, solder as below (Li-Po charger version only):
 
 ![](https://i.imgur.com/m4YsL9f.jpg)
 
