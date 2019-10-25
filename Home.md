@@ -17,6 +17,8 @@ Welcome to the jorian wiki!
 * Receiver is built from [BlueMicro51](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) board and 3.3V Pro Micro (no level shifters)
 * First LED in the strip blinks blue on power on
 
+Note there's a battery leak in the version 1.0, see [[Issues]].
+
 ## Firmware
 
 You need both Radio (for the halves and the receiver) and QMK firmware (for the Pro Micro).
