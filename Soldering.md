@@ -24,7 +24,7 @@ I used [BlueMicro nRF51 PCB](https://github.com/jpconstantineau/NRF52-Board/tree
 * Solder the YJ-14015 Bluetooth modules
 * Solder battery OR Li-Po jumpers (both sides), solder i2c jumpers (facing up side)
 
-Next steps are for Jorian RGB only:
+### Next steps are for Jorian RGB only
 
 * Solder LEDs (22 sk6812mini LEDs for each side, see [pictures](https://imgur.com/a/ox6qtGx) for the reference)
 * Solder 3.3V regulator (SOT23-5) and two 10 uF capacitors (see Kicad)
