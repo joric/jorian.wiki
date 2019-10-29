@@ -13,7 +13,7 @@ There are three parts: receiver and two keyboard halves. You can skip receiver i
 
 ### Receiver
 
-I used [BlueMicro nRF51 PCB](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015), YJ-14015 module and a regular black Pro Micro with 5V regulator replaced with 3.3V regulator. It's enough to solder 4 pins: VCC, GND, RX and TX. See [mitosis/#10](https://github.com/reversebias/mitosis/pull/10) for details.
+I used [BlueMicro nRF51 PCB](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015), YJ-14015 module and a regular Pro Micro with 5V regulator replaced with 3.3V regulator. It's enough to solder 4 pins: VCC, GND, RX and TX. See [mitosis/#10](https://github.com/reversebias/mitosis/pull/10) for details.
 
 ![](https://i.imgur.com/Ed3KmLV.jpg)
 
