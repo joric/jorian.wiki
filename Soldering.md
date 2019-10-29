@@ -9,6 +9,16 @@ Mind that 03962A chargers don't have power selector so they don't work without t
 
 ## Soldering
 
+There are three parts: receiver and two keyboard halves. You can skip receiver if you're planning to use [bluetooth firmware](https://github.com/joric/bluetosis).
+
+### Receiver
+
+I used [BlueMicro nRF51 PCB](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015), YJ-14015 module and a regular black Pro Micro. It's enough to solder just 4 pins: VCC, GND, RX and TX.
+
+![](https://i.imgur.com/Ed3KmLV.jpg)
+
+### Keyboard
+
 * Solder thumb and pinky parts with 2-row headers, make solder bridges to connect the parts
 * Solder battery holders (or battery pad jumpers if you want battery between the PCBs)
 * Solder the YJ-14015 Bluetooth modules
