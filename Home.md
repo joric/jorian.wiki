@@ -1,4 +1,4 @@
-Welcome to the jorian wiki!
+Welcome to the jorian wiki! Please read [[issues]] article first.
 
 ### Version 1.0 (Revision A, Jorian Christmas Edition)
 
