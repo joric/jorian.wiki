@@ -1,4 +1,4 @@
-Please refer to https://github.com/joric/jorian/issues/1
+Please also read https://github.com/joric/jorian/issues/1
 
 ## Version 1.0 PCB issues
 
