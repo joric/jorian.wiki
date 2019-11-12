@@ -1,5 +1,3 @@
-Please also read https://github.com/joric/jorian/issues/1
-
 ## Version 1.0 PCB issues
 
 * Breakable parts are hard to break without incisions, need mouse bites (plate cutouts too)
@@ -99,3 +97,7 @@ void hw_keys_handler() {
 ```
 
 ![](https://i.imgur.com/6wPXkEm.png)
+
+## References
+
+* https://github.com/joric/jorian/issues/1
