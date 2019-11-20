@@ -14,7 +14,7 @@ Welcome to the jorian wiki! Please read [[issues]] article first.
 
 * Press 3 thumb keys to toggle RGB modes (hardware shortcut, you can't change it in QMK)
 * LEDs require charging (03962A chargers, red LED is power on, blue LED is fully charged)
-* Receiver is built from [BlueMicro51](https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015) board and 3.3V Pro Micro (no level shifters)
+* Receiver is built from [BlueMicro51](https://github.com/jpconstantineau/NRF52-Board/tree/master/Misc%20PCBs/YJ-14015) board and 3.3V Pro Micro (no level shifters)
 * First LED in the strip blinks blue on power on
 
 Note there's a battery leak in the version 1.0, see [[Issues]].
