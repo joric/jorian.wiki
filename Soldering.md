@@ -46,6 +46,10 @@ Solder jumpers are kind of messed up in 1.0, solder as below (Li-Po charger vers
 
 ![](https://i.imgur.com/XuNksij.jpg)
 
+### LED order
+
+![](https://i.imgur.com/F1JsPoi.png)
+
 ## References
 
 * https://imgur.com/a/ox6qtGx Jorian pictures gallery on Imgur
