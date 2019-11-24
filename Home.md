@@ -34,7 +34,7 @@ Note that you can also use an unmodified [Mitosis firmware](https://github.com/r
 
 See uploading instructions here: https://github.com/joric/bluetosis/wiki/Uploading (do not flash softdevice, because it's not Bluetooth, it uses Nordic proprietary Gazell protocol)
 
-* https://github.com/joric/mitosis/tree/jorian-rgb (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support for 3.3V Pro Micros)
+* https://github.com/joric/mitosis/tree/jorian-rgb (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support)
 
 #### QMK firmware
 This is the software layout (for the Pro Micro). See the [[Layout]] article for the reference.
