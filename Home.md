@@ -34,7 +34,7 @@ Note that you can also use an unmodified [Mitosis firmware](https://github.com/r
 
 See uploading instructions here: https://github.com/joric/bluetosis/wiki/Uploading (do not flash softdevice, because it's not Bluetooth, it uses Nordic proprietary Gazell protocol)
 
-* [Source code](https://github.com/joric/mitosis/tree/jorian-rgb) (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support for 3.3V Pro Micros)
+* https://github.com/joric/mitosis/tree/jorian-rgb (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support for 3.3V Pro Micros)
 
 #### QMK firmware
 This is the software layout (for the Pro Micro). See the [[Layout]] article for the reference.
@@ -69,5 +69,5 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 ## References
 * https://imgur.com/a/ox6qtGx lots (!) of pictures
 * https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015
-* [Incomplete Bluetooth firmware](https://github.com/joric/bluetosis/tree/jorian/firmware) (does not work yet - no RGB support, no layout support)
+* https://github.com/joric/bluetosis/tree/jorian/firmware (incomplete)
 * https://github.com/reversebias/mitosis/pull/10 (Change baud rate to 250k)
