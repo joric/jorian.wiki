@@ -8,7 +8,7 @@ Welcome to the jorian wiki! Please read [[issues]] article first.
 * Reversible I2C display (SSD1306) support (no much place for it if you're using a battery holder)
 * Reversible 03962A Li-Po charger board support (also supports 3.3V voltage regulator)
 * CR2032 BS-7 battery holder support (both for CR2032 or LIR2032 with Li-Po charger)
-* Cherry MX, Low Profile Kailh and ALPS switches support (also can be used as plate)
+* Cherry MX, Low Profile Kailh and ALPS switches support (PCB also can be used as plate)
 
 ## Jorian RGB
 
