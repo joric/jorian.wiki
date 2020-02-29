@@ -10,13 +10,9 @@
 
 Read about it here: https://github.com/joric/nrfmicro/wiki/Issues#battery-leak-on-rgb-keyboards
 
-Possible solutions would be desoldering ALL LEDs OR cutting VCC line (and maybe adding a switch).
+Possible solutions would be desoldering ALL LEDs OR cutting VCC line (and maybe adding a switch). You could desolder LEDs so the keyboard won't draw more than the original Mitosis keyboard.
 
-It could be problematic but possible to cut through the VCC line for LEDs and to add a digital switch.
-
-You could desolder LEDs so the keyboard won't draw more than the original Mitosis keyboard.
-
-You could try just cutting LEDs off VCC net instead of desoldering them (either one or both cuts):
+It could be problematic but possible to cut through the VCC line for LEDs and to add a digital switch. You could try just cutting LEDs off VCC net instead of desoldering them (either one or both cuts):
 
 ![](https://i.imgur.com/4zwIhhn.jpg)
 
