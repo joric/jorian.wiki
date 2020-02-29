@@ -20,7 +20,7 @@ You could try just cutting LEDs off VCC net instead of desoldering them (either 
 
 ![](https://i.imgur.com/4zwIhhn.jpg)
 
-### Configuring and using power pin
+### Configuring and using power pin for the LEDs
 
 Power pin (I suggest using [PIN20](https://i.imgur.com/6wPXkEm.png)) can be turned on and off with a modified firmware for the keyboard halves. Put the code to enable and disable power pin somewhere [here](https://github.com/joric/mitosis/blob/jorian-rgb/mitosis-keyboard-basic/main.c#L121):
 ```cpp
