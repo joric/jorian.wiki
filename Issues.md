@@ -8,21 +8,17 @@
 
 ### Battery leak
 
-It's been recently discovered that battery could leak from LEDs (apparently there's still current when LEDs are off).
-All RGB Keyboards are affected (Corne, Helidox, etc.). According to specs, ws2812 LEDs draw 1mA of current when off:
-
-* https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf
-* https://www.pjrc.com/how-much-current-do-ws2812-neopixel-leds-really-use/
+Read about it here: https://github.com/joric/nrfmicro/wiki/Issues#battery-leak-on-rgb-keyboards
 
 Possible solutions would be desoldering ALL LEDs OR cutting VCC line (and maybe adding a switch).
 
-#### Desolder all LEDs
+It could be problematic but possible to cut through the VCC line for LEDs and to add a digital switch.
 
 You could desolder LEDs so the keyboard won't draw more than the original Mitosis keyboard.
 
-#### Add a power switching circuit
+You could try just cutting LEDs off VCC net instead of desoldering them (either one or both cuts):
 
-Read about it here: https://github.com/joric/nrfmicro/wiki/Issues#add-power-switching-circuit-to-the-board
+![](https://i.imgur.com/4zwIhhn.jpg)
 
 ### Configuring and using power pin
 
