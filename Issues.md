@@ -22,61 +22,7 @@ You could desolder LEDs so the keyboard won't draw more than the original Mitosi
 
 #### Add a power switching circuit
 
-It could be problematic but possible to cut through the VCC line for LEDs and to add a digital switch.
-
-You could try just cutting LEDs off VCC net instead of desoldering them (either one or both cuts):
-
-![](https://i.imgur.com/4zwIhhn.jpg)
-
-Circuitjs simulation for the power switch: http://tinyurl.com/y4zxoq2r
-
-![](https://i.imgur.com/UdTRv5C.jpg)
-
-1. Single N-MOSFET (Si2036) disconnects GND, there's no room for the second GND net. FAIL.
-2. Single P-MOSFET (AO3047) disconnects VCC at logical 1, interferes with deep sleep. FAIL.
-3. The solution is **high-side switch with active-high enable pin**, as in two mosfets and a resistor.
-
-#### Possible 2-FET solution
-
-* Si2036 (N-FET)
-* AO3047 (P-FET)
-* 10K resistor
-
-LVCC is LED VCC line, digital POWER_PIN turns LVCC on with the logical 1:
-
-![](https://i.imgur.com/fe5iJWG.jpg)
-
-#### Possible single SOT-23 package solution
-
-* [G5243A](https://www.aliexpress.com/item/32906275427.html) (high-side switch with active-high enable pin), recommended ([Vanxy store](https://vanxy888.aliexpress.com/store/1911309))
-
-Wire POWER_PIN to EN, GND to GND, VCC to IN, LVCC to OUT (capacitors are not necessary):
-
-![](http://images.vfl.ru/ii/1513688180/e318d121/19850638_m.png)
-
-* G5243A close substitutes: AP2821, RT9724.
-* Other possible substitutes (different pinout):
-RT9711
-NCP380
-FP6861
-RT9706
-AAT4612
-AAT4250
-AAT4610
-AAT4618
-NCT3521U
-MIC5214
-RT9702
-PI5PD2051B, 41B
-PI5PD2061, 65
-R5524N
-LN9701
-AOZ1310
-YF9001
-SiP4610
-AAT4614
-R5523N
-SC1301A/B.
+Read about it here: https://github.com/joric/nrfmicro/wiki/Issues#add-power-switching-circuit-to-the-board
 
 ### Configuring and using power pin
 
