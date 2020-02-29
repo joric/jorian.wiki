@@ -18,6 +18,8 @@ It could be problematic but possible to cut through the VCC line for LEDs and to
 
 #### Configuring and using power pin for the LEDs
 
+If you've managed to cut the VCC line for the leds and soldered a power mosfet you'd need a power control pin.
+
 Power pin (I suggest using [PIN20](https://i.imgur.com/6wPXkEm.png)) can be turned on and off with a modified firmware for the keyboard halves. Put the code to enable and disable power pin somewhere [here](https://github.com/joric/mitosis/blob/jorian-rgb/mitosis-keyboard-basic/main.c#L121):
 ```cpp
 #define POWER_PIN 20 // unused pin (marked as SWO)
