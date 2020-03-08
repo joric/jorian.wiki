@@ -41,3 +41,4 @@ void hw_keys_handler() {
 ## References
 
 * https://github.com/joric/jorian/issues/1
+* https://github.com/joric/nrfmicro/wiki/Issues#battery-leak-on-rgb-keyboards
