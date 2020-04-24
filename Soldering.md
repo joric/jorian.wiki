@@ -7,6 +7,8 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 
 Mind that 03962A chargers don't have power selector so they don't work without the battery.
 
+**WARNING! 03962A charger needs replacing 1.2K resistor to 33K to limit charging current for LIR2032 batteries!**
+
 ## Soldering
 
 There are three parts: receiver and two keyboard halves. You can skip receiver if you're planning to use [bluetooth firmware](https://github.com/joric/bluetosis).
