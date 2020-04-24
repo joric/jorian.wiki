@@ -7,7 +7,7 @@ You can solder two different builds with version 1.0 PCBs (Jorian Christmas Edit
 
 Mind that 03962A chargers don't have power selector so they don't work without the battery.
 
-**WARNING! 03962A charger needs replacing 1.2K resistor with 33K for LIR2032 batteries!**
+**WARNING! 03962A charger needs replacing 1.2K resistor with 33K for smaller (LIR2032) batteries!**
 
 ## Soldering
 
