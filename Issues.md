@@ -1,5 +1,6 @@
-## Version 1.0 PCB issues
+## Version 1.0 issues
 
+* Not enough current for 22 LEDs if you remove the battery (no source selector on 03962A) 
 * Breakable parts are hard to break without incisions, need mouse bites (plate cutouts too)
 * If you're soldering side parts without double row headers, solder leaks through the holes
 * Small clearance between switch pads in footprints (works fine, maybe fix in next version)
