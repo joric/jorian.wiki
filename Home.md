@@ -68,7 +68,7 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 
 ## References
 * https://imgur.com/a/ox6qtGx lots (!) of pictures
-* https://github.com/joric/nrfcmicro/wiki my wireless controller
+* https://github.com/joric/nrfmicro/wiki my wireless controller
 * https://github.com/jpconstantineau/NRF52-Board/tree/master/YJ-14015
 * https://github.com/joric/bluetosis/tree/jorian/firmware (incomplete)
 * https://github.com/reversebias/mitosis/pull/10 (Change baud rate to 250k)
