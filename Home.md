@@ -41,7 +41,7 @@ This is the software layout (for the Pro Micro). See the [[Layout]] article for 
 
 * [mitosis_jorian.hex](https://github.com/joric/qmk_firmware/raw/mitosis-jorian/keyboards/mitosis/keymaps/jorian/precompiled/mitosis_jorian.hex)
 
-To flash QMK, briefly short RST and GND on Pro Micro and run this (COM11 for example):
+To flash QMK to the dongle, briefly short RST and GND on Pro Micro and run this (COM11 for example):
 ```bash
 avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 ```
