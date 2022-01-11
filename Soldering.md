@@ -9,6 +9,8 @@ Mind that 03962A chargers don't have power selector so they don't work without t
 
 **WARNING! 03962A charger needs replacing 1.2K resistor with 33K for 45 mAh (LIR2032) batteries!**
 
+![](https://user-images.githubusercontent.com/852547/136074068-6f8b8e7f-edb2-44a1-bdb8-11167ddd5a0f.jpg)
+
 ## Soldering
 
 There are three parts: receiver and two keyboard halves. You can skip receiver if you're planning to use [bluetooth firmware](https://github.com/joric/bluetosis).
