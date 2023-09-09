@@ -68,6 +68,12 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 -c init -c "reset halt" -c "flash write_image erase %file:\=/%" -c "reset" -c exit
 ```
 
+## Modification for easier reach (New!)
+
+![684](https://github.com/joric/jorian/assets/852547/6333227c-83ef-4b2e-9d0d-0a325cd2cc65)
+
+https://kbd.news/Modification-for-easier-reach-684.html
+
 ## References
 * https://imgur.com/a/ox6qtGx lots (!) of pictures
 * https://github.com/joric/nrfmicro/wiki my wireless controller
