@@ -50,6 +50,8 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 
 ## Instructional Video
 
+[![](http://img.youtube.com/vi/QdX0h8hysV8/0.jpg)](https://youtu.be/QdX0h8hysV8)
+
 [![](http://img.youtube.com/vi/Uoy7foopaZE/0.jpg)](https://youtu.be/Uoy7foopaZE)
 
 ### build.cmd from the video:
