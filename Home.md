@@ -51,7 +51,7 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 #### Troubleshooting
 
 * You can get newest QMK by using mitosis software and adding my keymap: https://github.com/joric/qmk/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian
-* Newest QMK most likely will need 250 Baud, even for 16 Mhz arduinos.
+* Newest QMK most likely will need 250 Baud, even for 16 Mhz arduinos, because of UART changes: https://github.com/qmk/qmk_firmware/pull/15479
 
 ![image](https://github.com/joric/jorian/assets/852547/376c6948-ae06-4a8b-a475-5243d76fae97)
 
