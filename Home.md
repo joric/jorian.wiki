@@ -32,7 +32,7 @@ Note that you can also use an unmodified [Mitosis firmware](https://github.com/r
 * [jorian-right.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-right.hex)
 * [jorian-receiver.hex](https://github.com/joric/mitosis/raw/jorian-rgb/precompiled/jorian-receiver.hex)
 
-See uploading instructions here: https://github.com/joric/bluetosis/wiki/Uploading (do not flash softdevice, because it's not Bluetooth, it uses Nordic proprietary Gazell protocol)
+See uploading instructions here: https://github.com/joric/bluetosis/wiki/Uploading (note you don't really need to flash softdevice, because it's not Bluetooth, it uses Nordic proprietary Gazell protocol)
 
 * https://github.com/joric/mitosis/tree/jorian-rgb (RGB support, [250k baud](https://github.com/reversebias/mitosis/pull/10) support)
 
@@ -47,6 +47,13 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 ```
 
 * [Source code](https://github.com/joric/qmk_firmware/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian) (250k baud as well, build with `make mitosis:jorian`)
+
+#### Troubleshooting
+
+* You can get newest QMK by using mitosis software and adding my keymap: https://github.com/joric/qmk/tree/mitosis-jorian/keyboards/mitosis/keymaps/jorian
+* Newest QMK most likely will need 250 Baud, even for 16 Mhz arduinos.
+
+![image](https://github.com/joric/jorian/assets/852547/376c6948-ae06-4a8b-a475-5243d76fae97)
 
 ## Instructional Video
 
