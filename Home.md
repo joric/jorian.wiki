@@ -1,5 +1,7 @@
 Welcome to the jorian wiki! Please read [[issues]] article first.
 
+* New! Jorian 840 fork https://github.com/krikun98/jorian840
+
 ### Version 1.0 (Revision A, Jorian Christmas Edition)
 
 * 100x100mm PCB, made in KiCad, manufactured by Elecrow, $11.46 total for 10 PCBs
