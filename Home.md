@@ -63,7 +63,8 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -e -U flash:w:mitosis_jorian.hex
 
 [![](http://img.youtube.com/vi/Uoy7foopaZE/0.jpg)](https://youtu.be/Uoy7foopaZE)
 
-### build.cmd from the video:
+build.cmd from the video:
+
 ```bat
 @echo off
 set path=C:\SDK\openocd-0.10.0-dev-00247-g73b676c\bin-x64;%path%
@@ -77,7 +78,9 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 -c init -c "reset halt" -c "flash write_image erase %file:\=/%" -c "reset" -c exit
 ```
 
-## Modification for easier reach (New!)
+## Modifications
+
+Modification for easier reach (New!)
 
 ![684](https://github.com/joric/jorian/assets/852547/6333227c-83ef-4b2e-9d0d-0a325cd2cc65)
 
