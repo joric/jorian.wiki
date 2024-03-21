@@ -1,6 +1,7 @@
 Welcome to the jorian wiki! Please read [[issues]] article first.
 
-* **New!** Try Jorian 840 fork https://github.com/krikun98/jorian840 (recommended!)
+* **New!** Try Jorian 840 fork: https://github.com/krikun98/jorian840 (recommended!)
+* Check out my other keyboard, Jorne: https://github.com/joric/jorne/wiki
 
 ### Version 1.0 (Revision A, Jorian Christmas Edition)
 
